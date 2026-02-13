@@ -1,0 +1,10 @@
+{
+  "name": "personal-brand-website",
+  "version": "1.0.0",
+  "description": "Personal brand and consulting services website for Mohamad Al Shawish",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
